@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.venv/
+.scout-state.json
+.scout-audit.jsonl
+
+# internal owner notes (not published)
+ZULFAN-STEPS.md
+BROWSER-TASK.md
